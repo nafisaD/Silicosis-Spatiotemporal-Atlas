@@ -1,0 +1,39 @@
+{
+  "title": "Analysis code for “Spatiotemporal Dynamics of Proinflammatory, Profibrotic, and Epithelial Niches During Nodule Maturation in Mouse Silicosis”",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "Dilixiati, Nafeisa",
+      "affiliation": "Department of Occupational Medicine and Toxicology, Clinical Center for Interstitial Lung Diseases, Beijing Institute of Respiratory Medicine, Beijing Chao-Yang Hospital, Capital Medical University, Beijing 100020, China"
+    },
+    {
+      "name": "Zhao, Wei",
+      "affiliation": "Department of Occupational Medicine and Toxicology, Clinical Center for Interstitial Lung Diseases, Beijing Institute of Respiratory Medicine, Beijing Chao-Yang Hospital, Capital Medical University, Beijing 100020, China"
+    },
+    {
+      "name": "Wang, Yuanying",
+      "affiliation": "Department of Occupational Medicine and Toxicology, Clinical Center for Interstitial Lung Diseases, Beijing Institute of Respiratory Medicine, Beijing Chao-Yang Hospital, Capital Medical University, Beijing 100020, China"
+    },
+    {
+      "name": "Song, Yawen",
+      "affiliation": "Department of Occupational Medicine and Toxicology, Clinical Center for Interstitial Lung Diseases, Beijing Institute of Respiratory Medicine, Beijing Chao-Yang Hospital, Capital Medical University, Beijing 100020, China"
+    },
+    {
+      "name": "Sun, Di",
+      "affiliation": "Department of Respiratory and Critical Care Medicine, Nanjing Drum Tower Hospital, Affiliated Hospital of Medical School, Nanjing University, Nanjing, Jiangsu, China"
+    },
+    {
+      "name": "Ye, Qiao",
+      "affiliation": "Department of Occupational Medicine and Toxicology, Clinical Center for Interstitial Lung Diseases, Beijing Institute of Respiratory Medicine, Beijing Chao-Yang Hospital, Capital Medical University, Beijing 100020, China"
+    }
+  ],
+  "description": "R and Python scripts for selected analyses of mouse lung single-cell RNA sequencing and Visium HD spatial transcriptomics data, including RNA velocity, STAMP topic modeling, cell2location deconvolution and CellPhoneDB ligand–receptor analysis.",
+  "keywords": [
+    "Silicosis",
+    "Pulmonary fibrosis",
+    "Single-cell RNA sequencing",
+    "Spatial transcriptomics",
+    "Visium HD"
+  ]
+}
